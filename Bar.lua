@@ -501,6 +501,9 @@ local wantOwner = {}
 -- The bars whose OnSizeChanged is hooked, each once.
 ---@type table<StatusBar, boolean>
 local sized = {}
+-- The bars the log has as ones the liquid cannot follow, until they can be.
+---@type table<StatusBar, boolean?>
+local refused = {}
 
 ---@param bar StatusBar
 local function Resized(bar)
@@ -551,9 +554,12 @@ function ns.Attach(bar, kind, setting, owner)
     end
     local width, height = bar:GetWidth(), bar:GetHeight()
     if bar:GetOrientation() ~= "HORIZONTAL" or not (Usable(width) and Usable(height)) then
+        if not refused[bar] then ns.Log("bar", kind, "vertical or without a size") end
+        refused[bar] = true
         Drop(bar)
         return nil
     end
+    refused[bar] = nil
     ---@cast width number
     ---@cast height number
     local reversed = bar:GetReverseFill() and true or false
@@ -575,6 +581,7 @@ function ns.Attach(bar, kind, setting, owner)
     if not holder.live then
         holder.live = true
         live[#live + 1] = holder
+        ns.Log("bar", "liquid on " .. kind .. " of " .. tostring(ns.UnitOf(holder)))
         holder.clip:Show()
         ns.driver:Show()
     end

@@ -4,6 +4,7 @@
 ## Author: Langmans
 ## Version: @project-version@
 ## RequiredDeps: ElvUI, SmoothAnimatedBars
+## OptionalDeps: _DebugLog
 ## X-License: MIT
 
 Locales\enUS.lua
@@ -11,6 +12,7 @@ Borrow.lua
 ..\SmoothAnimatedBars\Themes.lua
 ..\SmoothAnimatedBars\Liquid.lua
 Core.lua
+Debug.lua
 Mirror.lua
 Bar.lua
 Dev.lua

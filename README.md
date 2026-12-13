@@ -131,6 +131,9 @@ dozen tables and drops the liquid's sparks and lightning; a bar coloured by valu
 one every quarter second. `ApplyAll` (any change in the settings) clears the cache. Class Color is
 made anew per unit, on a new unit only.
 
+With _DebugLog installed, `Debug.lua` logs which bars get a liquid, which it cannot follow and the
+effects' level, in a tab of its own under `/dl`.
+
 ### Development
 
 `.lua\bin\lua.exe tests\check.lua` runs StyLua, WoW Lua LS (100% type coverage) and the busted

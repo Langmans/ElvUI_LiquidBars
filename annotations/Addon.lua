@@ -95,6 +95,13 @@ ElvUI = nil
 ---@class AddonBorrowedCore
 ---@field Get fun(setting: string): nil
 
+---_DebugLog's global (a window of log tabs); nil when it is not loaded.
+---@class DebugLogApi
+---@field DebugLog fun(tab: string, format: string, ...: string) adds a line to the tab, made on first use
+
+---@type DebugLogApi?
+DLAPI = nil
+
 ---The addon's namespace, the `...` every file gets.
 ---@class AddonNamespace
 ---@field NAME string the folder's name, which every name the game sees comes from
@@ -132,6 +139,7 @@ ElvUI = nil
 ---@field ApplyAll fun()
 ---@field InsertOptions fun()
 ---@field DevOptions? fun(): table
+---@field Log fun(category: string, text: string, problem: string?)
 
 ---The liquid on one bar and its frames (Bar.lua).
 ---@class AddonHolder

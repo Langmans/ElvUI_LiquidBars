@@ -96,9 +96,16 @@ function ns.Effects()
     return ns.levels[ns.Level()] or ns.db().effects
 end
 
+-- The level the log has last.
+local logged ---@type string?
+
 ---Every liquid takes the level for the group the player is in now.
 function ns.ApplyEffects()
-    local effects = ns.Effects()
+    local effects, level = ns.Effects(), ns.Level()
+    if level ~= logged then
+        logged = level
+        ns.Log("effects", level)
+    end
     for _, holder in ipairs(ns.Live()) do
         if holder.effects ~= effects then
             holder.effects = effects
