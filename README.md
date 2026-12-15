@@ -4,6 +4,10 @@ Smooth Animated Bars' liquid in ElvUI's bars: waves, swirls, bubbles, sparkles a
 health and power bars of ElvUI's unit frames and in its experience, reputation and pet experience
 bars. For WoW: Forever.
 
+> [!NOTE]
+> **Inspiration:** Smooth Animated Bars by Jordan. Its liquid looked too good to keep out of my
+> ElvUI bars.
+
 ## What you need
 
 - **ElvUI**
