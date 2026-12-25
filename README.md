@@ -46,6 +46,8 @@ flows from right to left. Vertical bars keep ElvUI's own fill.
 
 ---
 
+![The options of Liquid Bars: Liquid above ElvUI's overlays; Liquid; Look; Power prediction in the liquid's colour; Mana; Rage; Energy; Focus; Astral Power; Solo and party; Raid; Big raid; and more](docs/options.svg)
+
 ## Technical part
 
 ### How it borrows Smooth Animated Bars

@@ -1,6 +1,8 @@
 package-as: ElvUI_LiquidBars
 
 ignore:
+  - tools
+  - docs
   - annotations
   - coverage
   - tests
